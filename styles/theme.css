@@ -202,8 +202,6 @@
 .slidev-vclick-target { transition: opacity .45s ease, transform .45s cubic-bezier(.2, .8, .2, 1); }
 .slidev-vclick-hidden { transform: translateY(14px); }
 
-/* backup */
-.backup-tag { position: absolute; top: 18px; right: 54px; font-size: 13px; color: var(--ah-muted); }
 .arch { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; font-size: 16px; align-items: stretch; }
 .arch .card b { display: block; font-size: 19px; margin-bottom: 4px; }
 .arch .run { color: var(--ah-green); font-size: 14px; margin-top: 6px; }
@@ -245,3 +243,6 @@
 
 /* v-mark (rough notation) draws its SVG inside the parent: keep the parent positioned so the mark lands on the words */
 .punch, .guess, .motto { position: relative; }
+
+/* slide number, bottom right */
+.slide-num { position: absolute; right: 28px; bottom: 16px; z-index: 20; font: 600 14px 'JetBrains Mono', monospace; color: var(--ah-muted); letter-spacing: .5px; }

@@ -1,6 +1,6 @@
 # AgentHalo pitch deck (Slidev)
 
-Chedly's story, 14 slides + 7 backup slides, in the reference deck's look: black, lime #ABE73B, Outfit (a free stand-in for Garet), pill bands and notched lime cards. Codes and logs stay in JetBrains Mono, like the product.
+Chedly's story, 15 slides (no backup), a 6-minute pitch, numbered bottom right, in the reference deck's look: black, lime #ABE73B, Outfit (a free stand-in for Garet), pill bands and notched lime cards. Codes and logs stay in JetBrains Mono, like the product.
 The full script, with timings and speakers, is in the speaker notes.
 
 ## Run it (Windows PowerShell, macOS or Linux)
@@ -12,7 +12,7 @@ npm run dev
 ```
 
 - **Audience view:** http://localhost:3030. Put it on the projector and press `F` for full screen.
-- **Presenter view, with the script, the next slide and a 5-minute countdown:** http://localhost:3030/presenter. Keep it on your laptop.
+- **Presenter view, with the script, the next slide and a 6-minute countdown:** http://localhost:3030/presenter. Keep it on your laptop.
 - **Keys:** `→` or `Space` for the next click or slide, `←` to go back, `O` for the overview.
 - **Offline:** the fonts are bundled, so after `npm install` no internet is needed on stage.
 
