@@ -1,0 +1,90 @@
+/* The reference deck's look (agenthalo-pitch.pptx): pure black, one lime accent (#ABE73B), a light geometric sans,
+   lime pill bands fading out at the edges, chevrons, dot groups, lime cards with black text and a notched corner.
+   Loaded after theme.css, so these rules win. Codes, logs and the panel card stay in JetBrains Mono, like the product. */
+:root {
+  --ah-bg: #000; --ah-surface: #0e0e0e; --ah-line: #262626;
+  --ah-green: #ABE73B; --ah-ok: #ABE73B; --ah-green-dim: #4e6a19; --lime: #ABE73B;
+  --slidev-theme-primary: #ABE73B;
+}
+
+/* page: black behind everything, decorations behind the content */
+.slidev-page { background: #000 !important; }
+.slidev-layout { background: transparent !important; box-shadow: none; position: relative; z-index: 1;
+  font-family: "Outfit", system-ui, sans-serif; font-weight: 400; font-size: 25px; }
+.slidev-layout h1 { font-family: "Outfit", sans-serif; font-weight: 400; font-size: 46px; color: var(--lime); letter-spacing: -.5px; }
+.slidev-layout h1::before { content: none; }
+.slidev-layout b, .slidev-layout strong { font-weight: 700; }
+
+/* terminal bits keep the product's monospace */
+.clock, .code, .log, .bubble, .hidden-comment, .decision, .prompt, .kv, .typing, .origins .v, .label, .facts span, .ah-footer {
+  font-family: "JetBrains Mono", monospace; }
+.log, .kv { font-size: 22px; }
+
+.kicker { font-size: 17px; color: #9a9a9a; }
+.kicker::before { content: "• "; color: var(--lime); }
+.punch { font-weight: 600; }
+.punch::before { color: var(--lime); }
+.wordmark { font-weight: 600; }
+.wordmark::before { content: none; }
+.motto { font-weight: 600; }
+.cold-open h1 { color: #fff; font-weight: 300; font-size: 52px; }
+
+/* cards: rounded; dark by default */
+.card { border-radius: 16px; background: var(--ah-surface); border: 1px solid var(--ah-line); }
+.decision, .hidden-comment, .posted { border-radius: 14px; }
+
+/* lime cards with black text and the reference's notched top-right corner */
+.three .card:not(.dim), .tiers .card:not(.hl), .team .card, .road .card, .stack .card, .calc, .ask {
+  position: relative; background: var(--lime); color: #000; border: 0; overflow: hidden; }
+.three .card:not(.dim)::after, .tiers .card:not(.hl)::after, .team .card::after, .road .card::after, .stack .card::after {
+  content: ""; position: absolute; top: -1px; right: -1px; width: 54px; height: 24px; background: #000; border-bottom-left-radius: 16px; }
+:is(.three, .team, .road, .stack) .card :is(.kicker, .muted, .ok, .role), .tiers .card:not(.hl) :is(.kicker, .muted, .ok),
+.calc :is(.kicker, .hero), .ask b { color: #000 !important; }
+:is(.three, .tiers, .team, .road, .stack) .card .kicker::before, .calc .kicker::before { color: #000; }
+.calc .hero { font-weight: 700; }
+.ask { font-weight: 500; }
+.tiers .hl { border: 2px solid var(--lime); }
+.tiers .hl b { color: var(--lime); }
+.three .card b, .team b { font-weight: 700; }
+.dim { background: transparent; border: 2px dashed var(--lime); }
+.proof .card { border: 2px solid var(--lime); }
+.facts span { border-radius: 999px; border-color: var(--lime); color: var(--lime); background: transparent; }
+
+/* tables */
+.slidev-layout table { font-size: 19px; }
+.slidev-layout td:last-child { background: rgba(171, 231, 59, .1); }
+.slidev-layout th:last-child { color: #000; background: var(--lime); border-top-left-radius: 12px; border-top-right-radius: 12px; }
+
+/* decorations */
+.deco { position: absolute; inset: 0; overflow: hidden; pointer-events: none; z-index: 0; }
+.deco > * { position: absolute; display: none; }
+.band { height: 46px; border-radius: 999px; background: linear-gradient(90deg, rgba(171, 231, 59, 0), var(--lime) 75%); }
+.band.rev { background: linear-gradient(270deg, rgba(171, 231, 59, 0), var(--lime) 75%); }
+.arc { width: 240px; height: 300px; border: 34px solid var(--lime); border-radius: 160px;
+  -webkit-mask-image: linear-gradient(to bottom, transparent 5%, #000 55%); mask-image: linear-gradient(to bottom, transparent 5%, #000 55%); }
+.chev { gap: 4px; }
+.chev i { display: block; width: 46px; height: 16px; background: linear-gradient(90deg, var(--lime), rgba(171, 231, 59, .15)); clip-path: polygon(0 50%, 100% 0, 70% 50%, 100% 100%); }
+.dots { gap: 7px; }
+.dots i { display: block; width: 13px; height: 13px; border-radius: 50%; background: var(--lime); }
+
+/* a: cover. Band top right, band bottom left, chevrons, dots */
+.deco-a .b1 { display: block; top: -18px; right: -60px; width: 440px; }
+.deco-a .b2 { display: block; bottom: -20px; left: -80px; width: 480px; background: linear-gradient(270deg, rgba(171, 231, 59, 0), var(--lime) 75%); }
+.deco-a .chev { display: flex; right: 60px; bottom: 70px; }
+.deco-a .dots { display: flex; right: 70px; top: 52px; }
+/* b: a lime arc opening from the right edge, small band top right */
+.deco-b .arc { display: block; right: -170px; bottom: -110px; }
+.deco-b .b1 { display: block; top: -26px; right: 120px; width: 260px; height: 40px; }
+/* c: pills along the bottom edge */
+.deco-c .b1 { display: block; bottom: -26px; left: -40px; width: 320px; }
+.deco-c .b2 { display: block; bottom: -26px; left: 310px; width: 320px; }
+.deco-c .b3 { display: block; bottom: -26px; left: 660px; width: 360px; }
+/* e: band top right only (busy slides) */
+.deco-e .b1 { display: block; top: -22px; right: -40px; width: 330px; }
+/* d: band top right, dots bottom right */
+.deco-d .b1 { display: block; top: -22px; right: -40px; width: 330px; }
+.deco-d .dots { display: flex; right: 60px; bottom: 34px; }
+
+.sources { bottom: 40px; }
+.ah-footer { z-index: 2; bottom: 12px; color: #777; }
+.ah-footer .wm::before { color: var(--lime); }
