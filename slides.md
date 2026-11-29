@@ -228,7 +228,7 @@ layout: center
 
 <div class="fw">
 <div v-click="1" class="card step"><div class="n">1 · split</div>Hidden text (white-on-white, tiny, off-screen, HTML comments, invisible Unicode) is pulled out. The agent gets only visible text; <span class="ok">you see the rest in the side panel.</span></div>
-<div v-click="2" class="card step"><div class="n">2 · detect</div>Each sentence is scored by a DeBERTa-v3 detector we fine-tuned and a keyword check in French, English, Arabic and Derja.</div>
+<div v-click="2" class="card step"><div class="n">2 · detect</div>Each sentence is scored by a DeBERTa-v3 detector we fine-tuned, <span class="warn">English only for now</span>, and a keyword check that also covers French, Arabic and Derja.</div>
 <div v-click="3" class="card step"><div class="n">3 · clean</div>Flagged sentences become a marker before the agent reads them. The page is flagged, so <span class="ok">the bodyguard gets stricter</span>.</div>
 </div>
 
@@ -255,8 +255,10 @@ layout: center
 
 "Gate one, the firewall.
 (click) Anything a person can't see, white text, tiny text, HTML comments, is pulled out. The agent reads only what you see; the hidden part shows up in your side panel.
-(click) Every sentence is scored by a detector we fine-tuned, and a keyword check in French, English, Arabic and Derja.
+(click) Every sentence is scored by a detector we fine-tuned, in English for now, and a keyword check that also covers French, Arabic and Derja.
 (click) Orders to the AI are replaced by a marker, and the page is flagged.
+
+If asked "does the model speak Arabic?": not yet. It was trained on English and scores 0 on Arabic and Derja (report FN 1); the keyword check caught all 6 of those attacks. A French and Arabic detector is on the 0–3 month roadmap.
 (click) It never blocks reading. But AI can be fooled, so the final word goes to gate two."
 -->
 
@@ -400,7 +402,7 @@ Maths: 5 TND × 12 = 60 TND per seat-year; 4,850 / 60 ≈ 80.
 # Say yes to AI agents.
 
 <div class="road">
-<div class="card"><div class="kicker">0–3 months</div>open source + 3 pilots with accounting firms · catch rewritten codes · detector in Arabic, Derja, French</div>
+<div class="card"><div class="kicker">0–3 months</div>open source + 3 pilots with accounting firms · catch rewritten codes · detector in French, Arabic and Derja (English only today)</div>
 <div class="card"><div class="kicker">3–9 months</div>published Chrome extension · allow-list of Tunisian banks and payment gateways · company rules and incident reports</div>
 <div class="card"><div class="kicker">9–24 months</div>banks · MENA · francophone Africa</div>
 </div>
@@ -421,4 +423,20 @@ Tonight, Chedly asks his agent for an address. He gets the address. The forum ge
 Gartner tells companies to block AI browsers. AgentHalo lets them say yes. Thank you."
 
 Emergency ending (at the one-minute signal, jump here): "In short: an AI agent should never hand over your codes or your money because a web page told it to. AgentHalo checks where everything came from, and it works today. Thank you."
+-->
+
+---
+layout: center
+transition: fade
+deco: a
+---
+
+<div class="reveal">
+<HaloMark :size="110" pulse />
+<div class="wordmark">Thank you for your attention</div>
+<div class="kicker">Profane Hydara · Houssein Elyatim · Mahdi Helali · Firas Jebeniani</div>
+</div>
+
+<!--
+Stay on this slide during the jury's questions.
 -->

@@ -1,6 +1,6 @@
 # AgentHalo pitch deck (Slidev)
 
-Chedly's story, 15 slides (no backup), a 6-minute pitch, numbered bottom right, in the reference deck's look: black, lime #ABE73B, Outfit (a free stand-in for Garet), pill bands and notched lime cards. Codes and logs stay in JetBrains Mono, like the product.
+Chedly's story, 16 slides (no backup), a 6-minute pitch, numbered bottom right, in the reference deck's look: black, lime #ABE73B, Outfit (a free stand-in for Garet), pill bands and notched lime cards. Codes and logs stay in JetBrains Mono, like the product.
 The full script, with timings and speakers, is in the speaker notes.
 
 ## Run it (Windows PowerShell, macOS or Linux)
