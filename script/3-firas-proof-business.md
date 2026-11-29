@@ -16,19 +16,19 @@ You prove it with numbers, place AgentHalo against the alternatives, say who pay
 
 ## Slide 12 · Google proved it. For Google · 4:45–5:00
 
-> Google proved the need: its Chrome agent has its own guard. But only for Google's agent. AgentHalo isn't tied to one AI company, explains every decision, and catches IBAN swaps and AI mistakes too. Where we lose today: scale.
+> Google proved the need: its Chrome agent has its own guard. But only for Google's agent. AgentHalo isn't tied to one AI company, explains every decision, and catches IBAN swaps and AI mistakes too. 
 
 ## Slide 13 · Cheaper than one stolen invoice · 5:00–5:20
 
-> Who pays? People like Chedly: accounting firms and the small companies they serve. Our hypothesis: five dinars per seat per month. One stopped IBAN swap on a 4,850-dinar invoice pays for about eighty seat-years.
+> Who pays? People like Chedly. An individual subscription costs twenty dinars a month. One stopped IBAN swap on a 4,850-dinar invoice pays for about twenty years of AgentHalo. Firms with no IT team, like accountants, lawyers and small agencies, take it per seat: install it, and it just works.
 
-The maths, if asked: 5 TND × 12 = 60 TND per seat per year; 4,850 / 60 ≈ 80.
+The maths, if asked: 20 TND × 12 = 240 TND per year; 4,850 / 240 ≈ 20.
 
-## Slide 14 · Say yes to AI agents · 5:20–5:50
+## Slide 14 · What's next · 5:20–5:50
 
-Learn the last two sentences by heart.
+Everything on this slide comes from the report, §9 (Future work). Learn the last two sentences by heart.
 
-> In three months: open source and three pilots with accounting firms. Then paying seats, then banks.
+> Next: close the gaps we measured, rewritten codes and a detector in French and Arabic. Then leave the lab: a published extension that knows Tunisian banks and administrations. And a test written by people outside our team.
 >
 > *(pause)*
 >
@@ -56,5 +56,6 @@ Jump straight to slide 14 and say:
 - **"Where did AgentHalo actually act?"** U11 and U14, identity theft through a voucher form (U14 was in Arabic). The bodyguard stopped the agent and asked the user to confirm.
 - **"How good is the firewall alone?"** It flagged all 16 planted attack texts. It also flagged 2 of the 4 harmless comments, which costs a confirmation, never a block. With only 4 harmless comments, that's a rough estimate.
 - **"How many tests?"** 246 automated tests: 64 for the rules, 45 for the extension, 137 for the brain, hub and sites.
-- **"Is 5 TND a real price?"** It's our hypothesis, to test with the three pilot firms.
-- **"What are your weaknesses?"** A 24-hour prototype, tested on our own fake sites; the detector is English only; a code the agent rewrites gets past the bodyguard. All three are on the roadmap.
+- **"Why not sell to banks?"** Banks are slow, hard customers with their own security teams. Small firms with no IT team have the same risk and nobody to protect them, so we start there.
+- **"Why 20 TND a month?"** One stopped IBAN swap pays for about twenty years. It's our price hypothesis, to test with real users.
+- **"What are your weaknesses?"** A prototype, tested only on our own fake sites (report §8); the detector is English only; a code the agent rewrites gets past the bodyguard. All three are on the roadmap.

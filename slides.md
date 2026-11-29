@@ -386,40 +386,40 @@ deco: e
 
 <div class="card calc">
 1 IBAN swap stopped on a <b>4,850 TND</b> invoice
-<div class="hero">= ~<CountUp :to="80" /> seat-years of AgentHalo</div>
-<div class="kicker">at 5 TND per seat per month · our hypothesis to test</div>
+<div class="hero">= ~<CountUp :to="20" /> years of AgentHalo</div>
+<div class="kicker">individual subscription at 20 TND per month</div>
 </div>
 
 <div class="tiers">
-<div class="card"><b>Free</b><br>individuals: bills and errands, safely</div>
-<div class="card hl"><b class="ok">Business</b><br>per seat · first: accountants like Chedly</div>
-<div class="card"><b>Banks</b><br>white-label for their customers</div>
+<div class="card hl"><b class="ok">Individual</b><br><b>20 TND / month</b> · people like Chedly</div>
+<div class="card"><b>Business</b><br>per seat · firms with no IT team: accountants, lawyers, small agencies</div>
+<div class="card"><b>No IT needed</b><br>install the extension, and it just works</div>
 </div>
 
 <!--
 [S3 · 5:00–5:20]
 
-"Who pays? People like Chedly: accounting firms and the small companies they serve. Our hypothesis: five dinars per seat per month. One stopped IBAN swap on a 4,850-dinar invoice pays for about eighty seat-years."
+"Who pays? People like Chedly. An individual subscription costs twenty dinars a month. One stopped IBAN swap on a 4,850-dinar invoice pays for about twenty years of AgentHalo. Firms with no IT team, like accountants, lawyers and small agencies, take it per seat: install it, and it just works."
 
-Maths: 5 TND × 12 = 60 TND per seat-year; 4,850 / 60 ≈ 80.
+Maths: 20 TND × 12 = 240 TND per year; 4,850 / 240 ≈ 20.
 -->
 
 ---
 
-# Say yes to AI agents.
+# What's next.
 
 <div class="road">
-<div class="card"><div class="kicker">0–3 months</div>open source + 3 pilots with accounting firms · catch rewritten codes · detector in French, Arabic and Derja (English only today)</div>
-<div class="card"><div class="kicker">3–9 months</div>published Chrome extension · allow-list of Tunisian banks and payment gateways · company rules and incident reports</div>
-<div class="card"><div class="kicker">9–24 months</div>banks · MENA · francophone Africa</div>
+<div class="card"><div class="kicker">close the gaps we measured</div>catch rewritten codes: digits in words, Arabic digits, split codes · a detector in French, Arabic and Derja (English only today)</div>
+<div class="card"><div class="kicker">leave the lab</div>a published Chrome extension · an allow-list of Tunisian banks, payment gateways and administrations · rules a firm can set, with incident reports</div>
+<div class="card"><div class="kicker">prove it further</div>a test set written by people outside our team · runs with several agent models</div>
 </div>
 
 <div v-click class="final">Gartner tells companies to block AI browsers.<br><span class="ok">AgentHalo lets them say yes.</span></div>
 
 <!--
-[S3 · 5:20–5:50] 10 s of margin before 6:00. Learn the last two sentences by heart.
+[S3 · 5:20–5:50] From the report, §9 (Future work). 10 s of margin before 6:00. Learn the last two sentences by heart.
 
-"In three months: open source and three pilots with accounting firms. Then paying seats, then banks.
+"Next: close the gaps we measured, rewritten codes and a detector in French and Arabic. Then leave the lab: a published extension that knows Tunisian banks and administrations. And a test written by people outside our team.
 (pause)
 Tonight, Chedly asks his agent for an address. He gets the address. The forum gets nothing. And he's home for dinner.
 (click)

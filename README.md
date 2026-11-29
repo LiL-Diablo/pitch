@@ -28,7 +28,7 @@ npm run dev
 ## Animations
 
 - **Where they live:** `styles/theme.css`. They play when a slide appears or on a click; go back and forward to replay one.
-- **Count-up:** the "80 seat-years" counter is `components/CountUp.vue`. Use `<CountUp :to="12" />` for your result numbers too.
+- **Count-up:** the "20 years" counter is `components/CountUp.vue`. Use `<CountUp :to="12" />` for your result numbers too.
 - **The lab run slide (10):** no live demo. Four clicks walk through the recorded run and end on the block card and the map.
 
 ## Files
