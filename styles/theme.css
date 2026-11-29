@@ -246,3 +246,8 @@
 
 /* slide number, bottom right */
 .slide-num { position: absolute; right: 28px; bottom: 16px; z-index: 20; font: 600 14px 'JetBrains Mono', monospace; color: var(--ah-muted); letter-spacing: .5px; }
+
+/* track / subtheme badge */
+.subtheme { display: inline-block; margin-top: 4px; padding: 6px 16px; border: 1.5px solid var(--ah-green); border-radius: 999px; font-size: 16px; color: var(--ah-ink-2); }
+.subtheme b { color: var(--ah-green); }
+.reveal > .subtheme { animation: rise .45s ease .8s both; }

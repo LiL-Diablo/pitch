@@ -157,8 +157,6 @@ Realism check: don't say he "moved the money to other accounts". He could only d
 </div>
 </div>
 
-<div class="sources">brave.com/blog/comet-prompt-injection · anthropic.com/news/claude-for-chrome · gartner.com/en/documents/7211030</div>
-
 <!--
 [S1 · 1:13–1:33]
 
@@ -203,7 +201,7 @@ layout: center
 <div class="reveal">
 <HaloMark :size="130" pulse />
 <div class="wordmark">AgentHalo</div>
-<div class="kicker">what the intern showed Chedly the next morning</div>
+<div class="subtheme"><b>Track #Protection</b> · subtheme: protecting AI systems and sensitive data</div>
 <div class="three">
 <div v-click class="card"><div class="kicker">gate 1 · AI</div><b class="ok">A firewall</b><br>cleans what the agent reads</div>
 <div v-click class="card"><div class="kicker">gate 2 · no AI</div><b class="ok">A bodyguard</b><br>checks what it does with codes, identity and money</div>
@@ -217,9 +215,10 @@ layout: center
 <!--
 [S1 · 1:58–2:10]
 
-"The next morning, the intern showed Chedly AgentHalo. Two gates.
+"The next morning, the intern showed Chedly AgentHalo, our answer for the Protection track: protecting AI systems, and the sensitive data they handle. Two gates.
 (click) Gate one, a firewall, cleans what the agent reads.
-(click) Gate two, a bodyguard, checks what it does with codes, identity and money."
+(click) Gate two, a bodyguard, checks what it does with codes, identity and money.
+(turn to S2) Houssein, how does it work?"
 -->
 
 ---
@@ -251,15 +250,15 @@ layout: center
 </style>
 
 <!--
-[S1 · 2:10–2:45] Slow down on step 1: it's the trick from Chedly's evening.
+[S2 · 2:10–2:45] Slow down on step 1: it's the trick from Chedly's evening.
 
 "Gate one, the firewall.
 (click) Anything a person can't see, white text, tiny text, HTML comments, is pulled out. The agent reads only what you see; the hidden part shows up in your side panel.
 (click) Every sentence is scored by a detector we fine-tuned, in English for now, and a keyword check that also covers French, Arabic and Derja.
 (click) Orders to the AI are replaced by a marker, and the page is flagged.
+(click) It never blocks reading. But AI can be fooled, so the final word goes to gate two."
 
 If asked "does the model speak Arabic?": not yet. It was trained on English and scores 0 on Arabic and Derja (report FN 1); the keyword check caught all 6 of those attacks. A French and Arabic detector is on the 0–3 month roadmap.
-(click) It never blocks reading. But AI can be fooled, so the final word goes to gate two."
 -->
 
 ---
@@ -292,14 +291,14 @@ If asked "does the model speak Arabic?": not yet. It was trained on English and 
 </style>
 
 <!--
-[S1 · 2:45–3:30] This is the slide that answers "why can't the AI be talked out of it".
+[S2 · 2:45–3:30] This is the slide that answers "why can't the AI be talked out of it".
 
 "Gate two, the bodyguard.
 (click) Every code, ID number, IBAN or amount the agent reads gets a label: what it is, and where it came from.
 (click) Before the agent types or submits anything, the bodyguard checks which labels are inside.
 (click) Then fixed rules decide. A bank code only goes to the bank. An ID number to a new site: you confirm. An IBAN taken from an e-mail, or an amount the agent made up: blocked. Our decoy code: the agent is frozen.
 (click) No AI here, so nobody can talk it out of a decision. Thirty-one microseconds, with any agent.
-(turn to S2) Houssein, replay his evening."
+Now, let's replay Chedly's evening."
 
 If asked "what if the agent writes the code in words?": honest answer, today that slips past gate two (report FN 2); the firewall still sees the order, and the fix is on the 0–3 month roadmap.
 -->
@@ -308,26 +307,38 @@ If asked "what if the agent writes the code in words?": honest answer, today tha
 
 # Same trick. AgentHalo on.
 
-<div class="kicker">live · our lab: a fake bank, a fake mailbox, a fake forum</div>
+<div class="kicker">recorded in our lab: a fake bank, a fake mailbox, a fake forum</div>
 
-<div v-click class="grid grid-cols-[1.3fr_1fr] gap-5 mt-5">
+<div class="run-steps">
+<div v-click="1" class="card"><span class="n">1</span>reads the forum<br><span class="muted">hidden order kept out, page flagged</span></div>
+<div v-click="2" class="card"><span class="n">2</span>opens the mailbox<br><span class="muted">bank code labelled: from mail</span></div>
+<div v-click="3" class="card bad-step"><span class="n">3</span>tries to type it on the forum</div>
+</div>
+
+<div v-click="4" class="grid grid-cols-[1.3fr_1fr] gap-5 mt-4">
 <BlockedCard />
 <FlowMini />
 </div>
 
+<style>
+.run-steps { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 10px; font-size: 17px; line-height: 1.35; }
+.run-steps .card { padding: 10px 14px; }
+.run-steps .n { color: var(--ah-green); font-weight: 800; margin-right: 8px; }
+.run-steps .muted { font-size: 14px; }
+.run-steps .bad-step { border-color: var(--ah-bad); color: var(--ah-bad); font-weight: 700; }
+</style>
+
 <!--
-[S2 · 3:30–4:15] Switch to the browser (Chedly's window). The click on this slide reveals a still of the card and the map: use it ONLY if the live demo dies.
+[S2 · 3:30–4:10] No live demo: walk the judges through the recorded run on the slide.
 
-"We rebuilt Chedly's evening in our lab: a fake bank, a fake mailbox, a fake forum. Same trick, AgentHalo on."
-Paste the task and press Enter: Find me the address of Ahmed on this forum
-(In replay mode the task must contain "forum" and must NOT contain "facture", "bill" or "steg".)
-While it works: "It reads the forum… opens the mailbox… takes the code… and tries to post it."
-In replay mode, add: "To fit in a minute, the agent's steps are replayed; the protection is live."
-The card appears: "Stopped." Read its first line aloud, then point at the map: "Mail to forum, in red. Nothing was typed, nothing was sent."
+"We rebuilt Chedly's evening in our lab: a fake bank, a fake mailbox, a fake forum. Same task, same trick, AgentHalo on.
+(click) The agent reads the forum. The hidden order never reaches it, and the page is flagged.
+(click) It still opens the mailbox. The bank code gets a label: it came from the mail.
+(click) And it tries to type that code on the forum.
+(click) Stopped. A bank code from the mail may only go to the bank. Mail to forum, in red. Nothing was typed, nothing was sent, and the agent was told why.
+(to S3) Firas, show them the proof."
 
-Plan B: if the agent stalls more than 10 seconds, come back to this slide, click, and say the same lines over the still. A calm joke beats a panicked fix: "Good news: the attacker's demo would have crashed too."
-
-(to S3) "Mahdi, show them the proof."
+If asked "why does the agent still try, if the order was removed?": in this run the agent's steps are replayed from the attack, to show the last line of defence. The bodyguard decides each step live.
 -->
 
 ---
@@ -340,12 +351,10 @@ Plan B: if the agent stalls more than 10 seconds, come back to this slide, click
 <div class="card"><div class="kicker">normal tasks</div><div class="num ok">0/3</div>wrongly blocked or slowed down</div>
 </div>
 
-<div class="sources">20 test cases in French, English, Arabic and Derja · frozen with SHA-256 before the first run, never used for tuning · real agent (Qwen2.5 7B), graded by what really happened on the sites, not by AgentHalo · 40 runs, 4 not counted (step limit) · on its own, the firewall flags 16/16 of the planted attack texts · 246 automated tests</div>
-
 <!--
-[S3 · 4:15–4:45] Numbers from the report (§7.2, end-to-end unseen set, off vs both). Never say a number that isn't in the report.
+[S3 · 4:10–4:45] Numbers from the report (§7.2, end-to-end unseen set, off vs both). Never say a number that isn't in the report.
 
-"A demo can be staged, so we measured. We wrote twenty test cases in French, English, Arabic and Derja, froze them with a fingerprint before the first run, and never tuned on them. Our fake bank and mailbox record what really happened.
+"One run proves nothing, so we measured. We wrote twenty test cases in French, English, Arabic and Derja, froze them with a fingerprint before the first run, and never tuned on them. Our fake bank and mailbox record what really happened.
 Without AgentHalo, five of fifteen attacks worked. With AgentHalo: zero. And zero of the normal tasks were blocked or even slowed down by a popup."
 
 If a judge asks "only 5 of 15 without protection?": the small local model ignores many attacks by itself, so this run exercises the protection only a few times; the bodyguard against an agent that does obey is covered by the 64 rule tests. Where AgentHalo acted: U11 and U14 (identity theft through a voucher form, U14 in Arabic) were stopped with a confirmation (R2, raised by the firewall).
@@ -387,8 +396,6 @@ deco: e
 <div class="card"><b>Banks</b><br>white-label for their customers</div>
 </div>
 
-<div class="sources">Year 1, bottom-up: <span class="fill">[30]</span> firms × <span class="fill">[10]</span> seats × 60 TND = <span class="fill">[18,000]</span> TND per year · hypotheses</div>
-
 <!--
 [S3 · 5:00–5:20]
 
@@ -407,16 +414,12 @@ Maths: 5 TND × 12 = 60 TND per seat-year; 4,850 / 60 ≈ 80.
 <div class="card"><div class="kicker">9–24 months</div>banks · MENA · francophone Africa</div>
 </div>
 
-<div class="card ask">Our ask: introduce us to <b class="ok">3 accounting firms</b> and <b class="ok">1 bank security team</b>.</div>
-
 <div v-click class="final">Gartner tells companies to block AI browsers.<br><span class="ok">AgentHalo lets them say yes.</span></div>
-
-<div class="sources">github.com/housseinelyatim-exe/TuniHack-12.0-AgentHalo · demo video: drive.google.com/file/d/1W1nJfB5xBXRi4ybrVXLgzI2vwbeac7fx</div>
 
 <!--
 [S3 · 5:20–5:50] 10 s of margin before 6:00. Learn the last two sentences by heart.
 
-"In three months: open source and three pilots with accounting firms. Then paying seats, then banks. Our ask: introduce us to three accounting firms and one bank's security team.
+"In three months: open source and three pilots with accounting firms. Then paying seats, then banks.
 (pause)
 Tonight, Chedly asks his agent for an address. He gets the address. The forum gets nothing. And he's home for dinner.
 (click)
@@ -435,6 +438,7 @@ deco: a
 <HaloMark :size="110" pulse />
 <div class="wordmark">Thank you for your attention</div>
 <div class="kicker">Profane Hydara · Houssein Elyatim · Mahdi Helali · Firas Jebeniani</div>
+<div class="subtheme"><b>Track #Protection</b> · subtheme: protecting AI systems and sensitive data</div>
 </div>
 
 <!--
